@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>관광마케팅실 AI 프롬프트 실습 | 부산관광공사</title>
+  <meta name="description" content="부산관광공사 AI 역량강화 워크숍 — 관광마케팅실 직무 맞춤형 프롬프트 템플릿 24종">
+  <!-- OG -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="관광마케팅실 직무 맞춤형 AI 프롬프트 24종">
+  <meta property="og:description" content="부산관광공사 AI 역량강화 워크숍 — 홍보문구·이미지·숏폼 업무별 프롬프트 템플릿을 바로 사용하세요.">
+  <meta property="og:url" content="https://busan-tourism-marketing.vercel.app">
+  <meta property="og:image" content="https://busan-tourism-marketing.vercel.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="관광마케팅실 직무 맞춤형 AI 프롬프트 24종">
+  <meta name="twitter:description" content="부산관광공사 AI 역량강화 워크숍 — 홍보문구·이미지·숏폼 업무별 프롬프트 템플릿을 바로 사용하세요.">
+  <meta name="twitter:image" content="https://busan-tourism-marketing.vercel.app/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <style>
+    :root {
+      --black: #000000;
+      --panel: #0E0E10;
+      --card: #111114;
+      --card-hover: #17171B;
+      --gold: #D4A24C;
+      --gold-light: #E5BC78;
+      --gold-dark: #B5874A;
+      --gold-glow: rgba(212,162,76,0.13);
+      --gold-glow-strong: rgba(212,162,76,0.22);
+      --white: #FFFFFF;
+      --t1: #FFFFFF;
+      --t2: #B5B5B5;
+      --t3: #6A6A6A;
+      --t4: #3A3A3A;
+      --hairline: rgba(255,255,255,0.07);
+      --hairline-md: rgba(255,255,255,0.12);
+      --cat-a: #3B82F6;
+      --cat-b: #10B981;
+      --cat-c: #F97316;
+      --font: 'Pretendard Variable', 'Inter', -apple-system, sans-serif;
+      --font-num: 'Inter', sans-serif;
+      --radius: 18px;
+      --radius-sm: 10px;
+      --radius-xs: 6px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      background: var(--black);
+      color: var(--t1);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* ── HEADER ── */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: rgba(0,0,0,0.88);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .header-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      height: 58px;
+      padding: 0 28px;
+    }
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+    .logo-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-xs);
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-num);
+      font-size: 13px;
+      font-weight: 900;
+      color: #000;
+      letter-spacing: -0.03em;
+      box-shadow: 0 0 18px rgba(212,162,76,0.4);
+    }
+    .logo-text-wrap { line-height: 1.2; }
+    .logo-main {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--t1);
+      letter-spacing: -0.01em;
+    }
+    .logo-sub {
+      font-size: 10px;
+      color: var(--t3);
+      font-weight: 400;
+      letter-spacing: 0.04em;
+    }
+    .header-search {
+      flex: 1;
+      max-width: 280px;
+      position: relative;
+    }
+    .header-search input {
+      width: 100%;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--hairline-md);
+      border-radius: 22px;
+      padding: 7px 14px 7px 34px;
+      font-family: var(--font);
+      font-size: 13px;
+      color: var(--t1);
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .header-search input::placeholder { color: var(--t3); }
+    .header-search input:focus {
+      border-color: rgba(212,162,76,0.5);
+      background: rgba(255,255,255,0.08);
+    }
+    .search-ico {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--t3);
+      font-size: 13px;
+      pointer-events: none;
+    }
+    .header-tabs { display: flex; gap: 3px; }
+    .tab-btn {
+      padding: 5px 13px;
+      border-radius: 20px;
+      border: 1px solid transparent;
+      background: transparent;
+      font-family: var(--font);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--t3);
+      cursor: pointer;
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+    .tab-btn:hover { color: var(--t1); border-color: var(--hairline-md); }
+    .tab-btn.active {
+      background: var(--gold);
+      color: #000;
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+    .header-btns {
+      display: flex;
+      gap: 6px;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+    .hdr-btn {
+      padding: 5px 11px;
+      border-radius: var(--radius-xs);
+      border: 1px solid var(--hairline-md);
+      background: transparent;
+      font-family: var(--font);
+      font-size: 11px;
+      color: var(--t3);
+      cursor: pointer;
+      transition: all 0.18s;
+      white-space: nowrap;
+    }
+    .hdr-btn:hover { border-color: var(--gold); color: var(--gold); }
+
+    .hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.22;
+      pointer-events: none;
+      z-index: 0;
+    }
+    body.light .hero-video { opacity: 0.12; }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      background: var(--black);
+      padding: 88px 28px 100px;
+      overflow: hidden;
+    }
+    .hero-mesh {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(700px 700px at -5% 80%, var(--gold-glow) 0%, transparent 65%),
+        radial-gradient(500px 500px at 75% -10%, rgba(212,162,76,0.07) 0%, transparent 60%);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--hairline) 1px, transparent 1px),
+        linear-gradient(90deg, var(--hairline) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+      mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 80%);
+      z-index: 2;
+    }
+    .hero-inner {
+      position: relative;
+      max-width: 1240px;
+      margin: 0 auto;
+      z-index: 3;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      border: 1px solid rgba(212,162,76,0.4);
+      border-radius: 20px;
+      padding: 5px 14px 5px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 28px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      animation: riseIn 0.6s ease both;
+    }
+    .hero-badge::before {
+      content: '//';
+      font-family: var(--font-num);
+      font-size: 11px;
+      opacity: 0.6;
+    }
+    .hero-title {
+      font-family: var(--font);
+      font-size: clamp(38px, 5.5vw, 72px);
+      font-weight: 900;
+      color: var(--t1);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      margin-bottom: 10px;
+      animation: riseIn 0.6s ease 0.08s both;
+    }
+    .hero-title .gold-line {
+      display: inline;
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-decoration-thickness: 4px;
+      text-underline-offset: 6px;
+    }
+    .hero-subtitle {
+      font-size: clamp(20px, 3vw, 32px);
+      font-weight: 300;
+      color: var(--t2);
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+      animation: riseIn 0.6s ease 0.15s both;
+    }
+    .hero-subtitle strong {
+      color: var(--gold-light);
+      font-weight: 800;
+      font-family: var(--font-num);
+    }
+    .hero-meta {
+      font-size: 12px;
+      color: var(--t3);
+      margin-bottom: 52px;
+      animation: riseIn 0.6s ease 0.22s both;
+      letter-spacing: 0.05em;
+    }
+    .hero-meta span { color: var(--gold-dark); }
+
+    /* Steps */
+    .hero-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 40px;
+      animation: riseIn 0.6s ease 0.3s both;
+    }
+    .step-card {
+      background: var(--panel);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-sm);
+      padding: 16px 14px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      transition: border-color 0.2s;
+    }
+    .step-card:hover { border-color: rgba(212,162,76,0.3); }
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-num);
+      font-size: 11px;
+      font-weight: 800;
+      color: #000;
+      flex-shrink: 0;
+    }
+    .step-body { font-size: 11.5px; color: var(--t3); line-height: 1.5; }
+    .step-body strong {
+      display: block;
+      font-size: 12.5px;
+      color: var(--t1);
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    /* Tools */
+    .hero-tools { animation: riseIn 0.6s ease 0.38s both; }
+    .tools-label {
+      font-size: 10px;
+      color: var(--t4);
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    .tool-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tool-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 13px;
+      border-radius: 20px;
+      background: transparent;
+      border: 1px solid var(--hairline-md);
+      color: var(--t2);
+      font-size: 12px;
+      text-decoration: none;
+      font-family: var(--font);
+      transition: all 0.18s;
+    }
+    .tool-chip:hover {
+      background: rgba(212,162,76,0.08);
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    /* Hero bottom divider */
+    .hero-wave {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-dark), var(--gold), var(--gold-dark), transparent);
+      opacity: 0.5;
+    }
+
+    /* ── MAIN ── */
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 40px 28px 100px;
+    }
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      margin-bottom: 32px;
+      font-size: 12px;
+      color: var(--t3);
+      letter-spacing: 0.04em;
+    }
+    .result-count { font-weight: 700; color: var(--gold); font-family: var(--font-num); }
+
+    .cat-section { margin-bottom: 52px; }
+    .cat-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--hairline-md);
+    }
+    .cat-eyebrow {
+      font-family: var(--font-num);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--t4);
+    }
+    .cat-tag {
+      width: 30px;
+      height: 30px;
+      border-radius: var(--radius-xs);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: -0.02em;
+    }
+    .cat-header[data-cat="A"] .cat-tag { background: var(--cat-a); }
+    .cat-header[data-cat="B"] .cat-tag { background: var(--cat-b); }
+    .cat-header[data-cat="C"] .cat-tag { background: var(--cat-c); }
+    .cat-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--t1);
+      letter-spacing: -0.02em;
+    }
+    .cat-count {
+      margin-left: auto;
+      font-size: 11px;
+      color: var(--t4);
+      background: rgba(255,255,255,0.05);
+      padding: 2px 9px;
+      border-radius: 10px;
+      font-family: var(--font-num);
+    }
+
+    /* ── PROMPT CARD ── */
+    .prompt-card {
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-left: 3px solid;
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+      overflow: hidden;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .prompt-card:hover { background: var(--card-hover); border-color: var(--hairline-md); }
+    .prompt-card[data-cat="A"] { border-left-color: var(--cat-a); }
+    .prompt-card[data-cat="B"] { border-left-color: var(--cat-b); }
+    .prompt-card[data-cat="C"] { border-left-color: var(--cat-c); }
+    .prompt-card.hidden { display: none; }
+    .prompt-card.open { border-color: rgba(212,162,76,0.25); }
+
+    .card-toggle {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .card-id {
+      font-family: var(--font-num);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      padding: 3px 7px;
+      border-radius: var(--radius-xs);
+      color: white;
+      flex-shrink: 0;
+    }
+    [data-cat="A"] .card-id { background: var(--cat-a); }
+    [data-cat="B"] .card-id { background: var(--cat-b); }
+    [data-cat="C"] .card-id { background: var(--cat-c); }
+    .card-title-text {
+      flex: 1;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--t1);
+      letter-spacing: -0.01em;
+    }
+    .card-tool-badge {
+      font-size: 10.5px;
+      color: var(--t3);
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--hairline);
+      padding: 3px 9px;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+    .card-arrow {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.3s, background 0.2s, border-color 0.2s;
+      font-size: 11px;
+      color: var(--t3);
+    }
+    .prompt-card.open .card-arrow {
+      transform: rotate(180deg);
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #000;
+    }
+
+    .card-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.38s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .prompt-card.open .card-body { max-height: 900px; }
+    .card-body-inner {
+      padding: 4px 18px 18px;
+      border-top: 1px dashed var(--hairline);
+    }
+
+    /* Variable inputs */
+    .var-section { padding: 14px 0 10px; }
+    .var-section-label {
+      font-family: var(--font-num);
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold-dark);
+      margin-bottom: 10px;
+    }
+    .var-inputs { display: flex; flex-wrap: wrap; gap: 9px; }
+    .var-group { display: flex; flex-direction: column; gap: 4px; min-width: 140px; flex: 1; }
+    .var-label { font-size: 11px; font-weight: 600; color: var(--t3); }
+    .var-input {
+      border: 1px solid var(--hairline-md);
+      border-radius: var(--radius-xs);
+      padding: 7px 10px;
+      font-family: var(--font);
+      font-size: 13px;
+      color: var(--t1);
+      outline: none;
+      transition: border-color 0.18s, background 0.18s;
+      background: rgba(255,255,255,0.04);
+    }
+    .var-input:focus { border-color: var(--gold); background: rgba(212,162,76,0.05); }
+    .var-input::placeholder { color: var(--t4); font-style: italic; font-size: 12px; }
+
+    /* Prompt display */
+    .prompt-box {
+      background: rgba(0,0,0,0.4);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-xs);
+      padding: 14px 16px;
+      font-family: var(--font);
+      font-size: 13.5px;
+      line-height: 1.78;
+      color: var(--t2);
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin-bottom: 12px;
+    }
+    .var-hl {
+      background: rgba(212,162,76,0.15);
+      color: var(--gold);
+      border-radius: 3px;
+      padding: 1px 4px;
+      font-weight: 700;
+    }
+    .var-filled {
+      background: rgba(212,162,76,0.1);
+      color: var(--gold-light);
+      border-radius: 3px;
+      padding: 1px 4px;
+      font-weight: 700;
+    }
+
+    /* Action row */
+    .card-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 7px 18px;
+      background: var(--t1);
+      color: #000;
+      border: none;
+      border-radius: 20px;
+      font-family: var(--font);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.18s, color 0.18s;
+    }
+    .btn-copy:hover { background: var(--gold); color: #000; }
+    .btn-copy.copied { background: var(--gold); color: #000; }
+    .btn-tool {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 7px 14px;
+      background: transparent;
+      color: var(--t2);
+      border: 1px solid var(--hairline-md);
+      border-radius: 20px;
+      font-family: var(--font);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.18s;
+    }
+    .btn-tool:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* Tip */
+    .card-tip {
+      margin-top: 11px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 10px 14px;
+      background: rgba(212,162,76,0.05);
+      border-left: 2px solid var(--gold-dark);
+      border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+      font-size: 11.5px;
+      color: var(--gold-dark);
+      line-height: 1.55;
+    }
+
+    /* No results */
+    .no-results {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 64px 20px;
+      color: var(--t4);
+      gap: 12px;
+    }
+    .no-results p { font-size: 15px; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--panel);
+      border-top: 1px solid var(--hairline);
+      padding: 36px 28px;
+    }
+    .footer-inner { max-width: 1240px; margin: 0 auto; }
+    .footer-warning {
+      background: rgba(212,162,76,0.06);
+      border: 1px solid rgba(212,162,76,0.2);
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-bottom: 28px;
+      font-size: 12.5px;
+      color: var(--gold-dark);
+      line-height: 1.55;
+    }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footer-logo {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--t1);
+      letter-spacing: -0.02em;
+    }
+    .footer-logo span { color: var(--gold); }
+    .footer-copy { font-size: 11.5px; color: var(--t4); }
+
+    /* ── LIGHT MODE ── */
+    body.light {
+      --black: #F5F3EE;
+      --panel: #E8E6E0;
+      --card: #FFFFFF;
+      --card-hover: #EEECE7;
+      --gold-glow: rgba(212,162,76,0.07);
+      --gold-glow-strong: rgba(212,162,76,0.12);
+      --t1: #0A0A0A;
+      --t2: #3A3A3A;
+      --t3: #7A7A7A;
+      --t4: #AAAAAA;
+      --hairline: rgba(0,0,0,0.09);
+      --hairline-md: rgba(0,0,0,0.15);
+    }
+    body.light .site-header { background: rgba(245,243,238,0.93); }
+    body.light .header-search input { background: rgba(0,0,0,0.06); color: var(--t1); }
+    body.light .header-search input:focus { background: rgba(0,0,0,0.09); }
+    body.light .prompt-box { background: rgba(0,0,0,0.03); }
+    body.light .var-input { background: rgba(0,0,0,0.04); color: var(--t1); }
+    body.light .cat-count { background: rgba(0,0,0,0.06); }
+    body.light .card-tool-badge { background: rgba(0,0,0,0.05); }
+    body.light .card-arrow { background: rgba(0,0,0,0.06); }
+
+    /* Animations */
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-steps { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .header-tabs { display: none; }
+      .hero-steps { grid-template-columns: 1fr 1fr; }
+      .hero-title { font-size: 26px; }
+      .hero-subtitle { font-size: 18px; }
+    }
+    @media (max-width: 440px) {
+      .hero-steps { grid-template-columns: 1fr; }
+      .header-inner { gap: 10px; }
+      .logo-text-wrap { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo-wrap" href="#">
+      <div class="logo-mark">AI</div>
+      <div class="logo-text-wrap">
+        <div class="logo-main">관광마케팅실 AI 실습</div>
+        <div class="logo-sub">부산관광공사 × AICLab</div>
+      </div>
+    </a>
+
+    <div class="header-search">
+      <span class="search-ico">🔍</span>
+      <input type="text" id="searchInput" placeholder="프롬프트 검색..." autocomplete="off">
+    </div>
+
+    <div class="header-tabs">
+      <button class="tab-btn active" data-cat="ALL">전체</button>
+      <button class="tab-btn" data-cat="A">A 홍보문구</button>
+      <button class="tab-btn" data-cat="B">B 이미지</button>
+      <button class="tab-btn" data-cat="C">C 숏폼</button>
+    </div>
+
+    <div class="header-btns">
+      <button class="hdr-btn" id="themeToggle">☀️ 밝게</button>
+      <button class="hdr-btn" id="expandAll">전체 펼치기</button>
+      <button class="hdr-btn" id="collapseAll">전체 접기</button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="420160834_250515_oOi5o5jFM0GWS6N9ILtG.mp4" type="video/mp4">
+  </video>
+  <div class="hero-mesh"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-inner">
+    <div class="hero-badge">부산관광공사 AI 역량강화 워크숍</div>
+
+    <h1 class="hero-title">관광마케팅실 <span class="gold-line">직무 맞춤형</span></h1>
+    <h2 class="hero-subtitle">프롬프트 템플릿 <strong>24종</strong></h2>
+    <p class="hero-meta">AICLab <span>김진수</span> &nbsp;·&nbsp; 대괄호 [ ] 안의 변수를 내 업무에 맞게 바꿔 사용하세요</p>
+
+    <div class="hero-steps">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <div class="step-body"><strong>템플릿 선택</strong>업무에 맞는 카드를 펼쳐 선택</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div class="step-body"><strong>변수 입력</strong>[ ] 변수칸에 내 상황 입력</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div class="step-body"><strong>복사 후 실행</strong>복사 버튼 → 도구에 붙여넣기</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <div class="step-body"><strong>반드시 검수</strong>발행 전 담당자 최종 확인</div>
+      </div>
+    </div>
+
+    <div class="hero-tools">
+      <p class="tools-label">실습 도구 바로가기</p>
+      <div class="tool-chips">
+        <a href="https://chatgpt.com" target="_blank" rel="noopener" class="tool-chip">💬 ChatGPT</a>
+        <a href="https://claude.ai" target="_blank" rel="noopener" class="tool-chip">◆ Claude</a>
+        <a href="https://gemini.google.com" target="_blank" rel="noopener" class="tool-chip">✨ Gemini</a>
+        <a href="https://www.perplexity.ai" target="_blank" rel="noopener" class="tool-chip">🔍 Perplexity</a>
+        <a href="https://www.deepl.com" target="_blank" rel="noopener" class="tool-chip">🌐 DeepL</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-wave"></div>
+</section>
+
+<!-- ═══ MAIN ═══ -->
+<main class="wrap">
+  <div class="filter-bar">
+    <span><span class="result-count" id="resultCount">24</span>개 템플릿</span>
+  </div>
+
+  <div id="promptList"></div>
+  <div class="no-results" id="noResults">
+    <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    <p>검색 결과가 없습니다.</p>
+  </div>
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-warning">
+      <span>⚠️</span>
+      <div><strong>중요 안내:</strong> AI가 생성한 결과는 초안입니다. 사실·출처·저작권·초상권·개인정보를 반드시 담당자가 최종 확인한 후 발행해 주세요. 개인정보·기밀 정보는 AI 도구에 입력하지 마세요.</div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-logo">AICLab <span>·</span> 김진수</div>
+      <div class="footer-copy">부산관광공사 AI 역량강화 워크숍 · 관광마케팅실 직무 맞춤형 프롬프트 템플릿 24종</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── DATA ──
+const PROMPTS = [
+  // A. 홍보 문구 자동화
+  { id:'A-01', cat:'A', title:'채널별 홍보 문구 한 번에',
+    tool:'ChatGPT / Claude', toolUrl:'https://chatgpt.com',
+    prompt:`너는 관광지 SNS를 운영하는 베테랑 카피라이터다. 아래 정보를 바탕으로 인스타그램·페이스북·블로그용 홍보 문구를 각각 1개씩 작성해줘.\n- 관광지/행사: [관광지/행사]\n- 핵심 포인트: [핵심 포인트]\n- 타깃: [타깃]\n각 채널 특성(인스타=짧고 감성적, 페북=정보형, 블로그=상세)에 맞춰 톤을 다르게 하고, 마지막에 어떤 점을 강조했는지 한 줄로 설명해줘.`,
+    tip:"채널을 더 추가하고 싶으면 '여기에 스레드용도 추가'라고 이어서 요청하세요." },
+
+  { id:'A-02', cat:'A', title:'해시태그 30개 자동 생성',
+    tool:'ChatGPT / Gemini', toolUrl:'https://chatgpt.com',
+    prompt:`아래 게시물에 어울리는 인스타그램 해시태그를 30개 추천해줘. '대형 인기 태그 10개 / 중간 규모 태그 10개 / 우리 지역 특화 태그 10개'로 구분해서 표로 정리해줘.\n- 게시물 주제: [게시물 주제]\n- 지역: [지역]`,
+    tip:'중간 규모 태그가 노출에 가장 유리합니다. 너무 큰 태그만 쓰면 묻힙니다.' },
+
+  { id:'A-03', cat:'A', title:'행사 보도자료 → SNS 변환',
+    tool:'Claude / ChatGPT', toolUrl:'https://claude.ai',
+    prompt:`아래 보도자료를 SNS 게시물로 바꿔줘. 딱딱한 표현은 친근하게, 핵심 정보(일시·장소·신청)는 그대로 유지하고, 3초 안에 시선을 잡는 첫 문장으로 시작해줘. 200자 이내.\n[보도자료 본문]`,
+    tip:'긴 공문·보도자료를 그대로 붙여넣으면 됩니다. 정보 누락이 없는지 꼭 확인하세요.' },
+
+  { id:'A-04', cat:'A', title:'카드뉴스 문구 5장 구성',
+    tool:'ChatGPT / Claude', toolUrl:'https://chatgpt.com',
+    prompt:`'[주제]'를 주제로 인스타 카드뉴스 5장 분량의 문구를 작성해줘. 1장=후킹 표지, 2~4장=핵심 내용, 5장=행동 유도(저장·팔로우)로 구성하고, 각 장마다 큰 제목과 짧은 설명을 나눠줘.`,
+    tip:'장수를 7~10장으로 늘리면 정보형 카드뉴스가 됩니다.' },
+
+  { id:'A-05', cat:'A', title:'이벤트 참여 유도 문구 A/B',
+    tool:'ChatGPT', toolUrl:'https://chatgpt.com',
+    prompt:`아래 이벤트를 홍보할 SNS 문구를 서로 다른 전략으로 2가지(A안·B안) 작성해줘. A안은 '혜택 강조형', B안은 '감성 스토리형'으로. 각 안이 어떤 사람에게 더 잘 통할지도 알려줘.\n- 이벤트: [이벤트]`,
+    tip:'두 안을 실제로 올려보고 반응을 비교하면 우리 채널에 맞는 톤을 찾을 수 있습니다.' },
+
+  { id:'A-06', cat:'A', title:'우리 채널 톤 학습시키기 (컨텍스트)',
+    tool:'Claude / ChatGPT', toolUrl:'https://claude.ai',
+    prompt:`아래는 우리 관광 채널이 그동안 올린 인기 게시물 3개야. 이 글들의 말투·문장 길이·이모지 사용 패턴을 분석해서 '우리 채널 스타일 가이드'로 정리해줘. 그다음 같은 스타일로 '[새 주제]' 게시물을 하나 써줘.\n[인기 게시물 3개]`,
+    tip:"과거 게시물을 넣어주는 것이 '컨텍스트'입니다. 결과 품질이 확 올라갑니다." },
+
+  { id:'A-07', cat:'A', title:'[역질문] 좋은 문구를 위한 되묻기',
+    tool:'ChatGPT / Claude', toolUrl:'https://chatgpt.com',
+    prompt:`나는 관광지 홍보 문구를 쓰려고 해. 바로 쓰지 말고, 정말 효과적인 문구를 만들기 위해 네가 나에게 먼저 물어봐야 할 질문 5가지를 해줘. 내가 답하면 그 답을 반영해 문구를 완성해줘.`,
+    tip:'무엇을 입력해야 할지 막막할 때 가장 좋은 방법입니다. AI가 부족한 정보를 짚어줍니다.' },
+
+  { id:'A-08', cat:'A', title:'[메타] 문구용 최적 프롬프트 설계',
+    tool:'Claude / ChatGPT', toolUrl:'https://claude.ai',
+    prompt:`앞으로 내가 관광 SNS 홍보 문구를 만들 때 반복해서 쓸 수 있는 '최적의 프롬프트 템플릿'을 설계해줘. 어떤 정보를 넣어야 하는지 빈칸으로 표시하고, 왜 그 정보가 필요한지 설명도 붙여줘.`,
+    tip:"한 번 만든 템플릿을 메모장에 저장해두고 계속 재사용하세요. 이것이 '메타 프롬프트'입니다." },
+
+  // B. 이미지·카드뉴스
+  { id:'B-01', cat:'B', title:'홍보 이미지 생성 프롬프트 만들기',
+    tool:'이미지 생성 AI', toolUrl:'https://chatgpt.com',
+    prompt:`'[장면]'을 홍보 포스터용 이미지로 만들고 싶어. 이미지 생성 AI에 넣을 영어 프롬프트를 만들어주고, 한국어 번역도 함께 줘. 분위기는 [분위기], 가로형으로.`,
+    tip:'영어 프롬프트가 결과가 더 좋습니다. 분위기·색감·구도를 구체적으로 적을수록 정확합니다.' },
+
+  { id:'B-02', cat:'B', title:'카드뉴스 전체 기획 (표지~마지막)',
+    tool:'ChatGPT / 카드뉴스 미니앱', toolUrl:'https://chatgpt.com',
+    prompt:`'[주제]' 인스타 카드뉴스 [장수]장을 기획해줘. 각 장마다 ①제목 ②본문 문구 ③들어갈 이미지 설명(이미지 생성 AI용)을 표로 정리해줘. 표지는 시선을 끌게, 마지막 장은 저장·공유 유도로.`,
+    tip:'이미지 설명까지 한 번에 받으면 B-01 프롬프트에 바로 넣어 비주얼을 만들 수 있습니다.' },
+
+  { id:'B-03', cat:'B', title:'브랜드 색감·폰트 일관성 가이드',
+    tool:'ChatGPT / Gemini', toolUrl:'https://chatgpt.com',
+    prompt:`우리 관광 채널 카드뉴스의 통일감을 위해 색상 팔레트(메인·보조·강조 색 HEX 코드)와 어울리는 무료 한글 폰트 3가지를 추천해줘. 부산의 '[느낌]' 이미지에 맞게.`,
+    tip:'한 번 정한 색·폰트를 모든 콘텐츠에 적용하면 전문가 느낌이 납니다.' },
+
+  { id:'B-04', cat:'B', title:'이미지 대체 텍스트·캡션 자동',
+    tool:'ChatGPT / Claude', toolUrl:'https://chatgpt.com',
+    prompt:`방금 만든 홍보 이미지에 들어갈 ①인스타 캡션(감성형, 100자) ②시각장애인을 위한 대체 텍스트(이미지 설명) ③짧은 한 줄 슬로건을 만들어줘.\n- 이미지 내용: [이미지 내용]`,
+    tip:'대체 텍스트는 접근성과 검색 노출에 모두 도움이 됩니다. 공공기관 필수 요소입니다.' },
+
+  { id:'B-05', cat:'B', title:'포스터 문구 레이아웃 추천',
+    tool:'ChatGPT', toolUrl:'https://chatgpt.com',
+    prompt:`'[행사명]' 홍보 포스터를 만들려고 해. 들어갈 문구(헤드라인·서브·정보)를 정리하고, 시선 흐름을 고려해 어떤 문구를 위/가운데/아래에 배치하면 좋을지 추천해줘.`,
+    tip:'디자인 툴(미리캔버스·캔바)에 그대로 옮겨 쓰기 좋습니다.' },
+
+  { id:'B-06', cat:'B', title:'외국어 카드뉴스 동시 제작 (컨텍스트)',
+    tool:'ChatGPT / DeepL', toolUrl:'https://chatgpt.com',
+    prompt:`아래 한국어 카드뉴스 문구를 영어·일본어·중국어(간체)로 번역해줘. 직역이 아니라 각 나라 관광객에게 자연스럽게 읽히도록 현지화하고, 표로 언어별 정리해줘.\n[한국어 카드뉴스 문구]`,
+    tip:'공식 표현·고유명사(지명)는 사람이 한 번 더 확인하세요. 미묘한 뉘앙스에 한계가 있습니다.' },
+
+  { id:'B-07', cat:'B', title:'[리버스] 잘된 카드뉴스 역설계',
+    tool:'Claude / ChatGPT', toolUrl:'https://claude.ai',
+    prompt:`아래는 반응이 좋았던 다른 관광지의 카드뉴스 내용이야. 이걸 보고 ①어떤 구성·전략을 썼는지 분석하고 ②우리가 '[우리 주제]'로 비슷하게 만들려면 어떤 프롬프트를 써야 했을지 역으로 알려줘.\n[잘된 카드뉴스 내용]`,
+    tip:'성공 사례를 거꾸로 분석하면 우리 콘텐츠에 바로 적용할 공식이 나옵니다.' },
+
+  { id:'B-08', cat:'B', title:'[안전점검] 이미지·문구 발행 전 체크',
+    tool:'Claude / ChatGPT', toolUrl:'https://claude.ai',
+    prompt:`이 카드뉴스를 SNS에 올리기 전에 점검하려고 해. 다음을 확인해줘: ①사실 오류(날짜·장소·요금) ②저작권 위험 표현 ③개인정보 노출 ④특정 집단 비하·차별 소지 ⑤오탈자. 문제가 있으면 수정안을 제시해줘.\n[카드뉴스 문구]`,
+    tip:'발행 전 마지막 관문입니다. AI 점검 후에도 담당자가 최종 확인하세요.' },
+
+  // C. 숏폼 영상
+  { id:'C-01', cat:'C', title:'숏폼 기획안 (후킹+구성)',
+    tool:'ChatGPT / Claude', toolUrl:'https://chatgpt.com',
+    prompt:`'[관광지/행사]'를 알리는 30초 세로형 숏폼 영상을 기획해줘. ①3초 후킹 오프닝 ②장면별 구성(시간·화면·자막) ③마무리 행동 유도를 표로 정리해줘. 타깃은 [타깃].`,
+    tip:'첫 3초가 전부입니다. 후킹 문장을 2~3개 받아서 골라 쓰세요.' },
+
+  { id:'C-02', cat:'C', title:'영상 대본(나레이션) 작성',
+    tool:'Claude / ChatGPT', toolUrl:'https://claude.ai',
+    prompt:`위 기획안을 바탕으로 숏폼 나레이션 대본을 써줘. 말로 들었을 때 자연스럽게, 30초 분량(약 90자)으로. 강조할 단어는 **굵게** 표시해줘.`,
+    tip:'AI 음성(TTS)에 넣을 거면 문장을 짧게 끊어달라고 추가 요청하세요.' },
+
+  { id:'C-03', cat:'C', title:'장면별 영상 생성 프롬프트',
+    tool:'영상 생성 AI', toolUrl:'https://chatgpt.com',
+    prompt:`아래 장면들을 영상 생성 AI로 만들려고 해. 각 장면을 영어 프롬프트로 만들어주고 한국어도 함께 줘. 분위기는 [분위기], 9:16 세로형.\n- 장면1: [장면1]\n- 장면2: [장면2]`,
+    tip:'한 영상에 너무 많은 동작을 넣지 마세요. 장면당 한 가지 움직임이 안정적입니다.' },
+
+  { id:'C-04', cat:'C', title:'자막 텍스트 타이밍 구성',
+    tool:'ChatGPT / 자막 편집 AI', toolUrl:'https://chatgpt.com',
+    prompt:`아래 나레이션에 맞춰 화면 자막을 만들어줘. 한 화면에 한 문장씩, 너무 길지 않게 끊고, 각 자막이 몇 초쯤 나오면 좋을지 시간도 표시해줘.\n[나레이션 대본]`,
+    tip:'세로 영상은 자막이 핵심입니다. 소리 없이 봐도 이해되게 만드세요.' },
+
+  { id:'C-05', cat:'C', title:'영상 제목·설명·해시태그 세트',
+    tool:'ChatGPT / Gemini', toolUrl:'https://chatgpt.com',
+    prompt:`'[영상 주제]' 숏폼의 ①클릭을 부르는 제목 3개 ②유튜브 쇼츠 설명란(2~3줄) ③해시태그 10개를 만들어줘. 부산 관광 검색에 잘 걸리게.`,
+    tip:'제목 3개 중 가장 궁금증을 자극하는 것을 고르세요.' },
+
+  { id:'C-06', cat:'C', title:'트렌드 포맷에 맞춰 기획 (컨텍스트)',
+    tool:'ChatGPT / Perplexity', toolUrl:'https://chatgpt.com',
+    prompt:`요즘 인기 있는 여행 숏폼 포맷(예: 'OO 안 가면 후회', 'OO 현지인 추천')을 참고해서, '[우리 관광지]'에 맞는 숏폼 아이디어 5개를 제안해줘. 각 아이디어의 후킹 문장도 함께.`,
+    tip:'유행 포맷을 우리 콘텐츠에 입히면 제작이 빠르고 반응도 좋습니다.' },
+
+  { id:'C-07', cat:'C', title:'[역질문] 영상 기획 전 되묻기',
+    tool:'Claude / ChatGPT', toolUrl:'https://claude.ai',
+    prompt:`숏폼 홍보 영상을 만들려고 해. 바로 기획하지 말고, 방향을 정하기 위해 네가 먼저 물어봐야 할 질문 5가지(타깃·목적·길이·분위기·강조점 등)를 해줘. 답하면 기획안을 완성해줘.`,
+    tip:'영상은 만들기 전 방향 설정이 절반입니다. 되묻기로 시작하세요.' },
+
+  { id:'C-08', cat:'C', title:'[안전점검] 영상 발행 전 종합 점검',
+    tool:'Claude / ChatGPT', toolUrl:'https://claude.ai',
+    prompt:`이 숏폼을 올리기 전 점검해줘: ①사실 오류 ②배경 음악·이미지 저작권 ③등장 인물 초상권·개인정보 ④과장·허위 홍보 소지 ⑤출처 표기 필요 항목. 위험 요소와 대응 방법을 정리해줘.\n[영상 기획·대본]`,
+    tip:'음악·폰트·이미지의 상업적 이용 가능 여부를 꼭 확인하세요. 공공기관은 더 엄격합니다.' }
+];
+
+const CAT_LABELS = {
+  A: '홍보 문구 자동화',
+  B: '이미지·카드뉴스',
+  C: '숏폼 영상'
+};
+
+const VAR_HINTS = {
+  '관광지/행사':'예: 부산 광안리 야경', '핵심 포인트':'예: 무료, 야경 명소, 데이트',
+  '타깃':'예: 20~30대 커플', '게시물 주제':'예: 부산 해운대 봄꽃 축제', '지역':'예: 부산',
+  '보도자료 본문':'보도자료 본문 붙여넣기', '주제':'예: 부산 당일치기 코스',
+  '이벤트':'예: 부산 관광 사진 공모전', '새 주제':'예: 가을 단풍 명소',
+  '인기 게시물 3개':'인기 게시물 3개 붙여넣기',
+  '장면':'예: 노을 지는 광안대교와 사람들', '분위기':'예: 밝고 따뜻하게',
+  '장수':'예: 7', '느낌':'예: 바다·활기', '이미지 내용':'예: 해운대 백사장의 일출',
+  '행사명':'예: 부산불꽃축제', '한국어 카드뉴스 문구':'한국어 카드뉴스 문구 붙여넣기',
+  '우리 주제':'예: 감천문화마을', '잘된 카드뉴스 내용':'잘된 카드뉴스 내용 붙여넣기',
+  '카드뉴스 문구':'카드뉴스 문구 붙여넣기', '영상 주제':'예: 부산 야시장 먹방',
+  '장면1':'예: 해운대 해변을 걷는 사람들', '장면2':'예: 부산 야시장 음식 클로즈업',
+  '나레이션 대본':'나레이션 대본 붙여넣기', '우리 관광지':'예: 감천문화마을',
+  '영상 기획·대본':'영상 기획·대본 붙여넣기'
+};
+
+// ── UTILS ──
+function esc(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+function extractVars(txt) {
+  const re = /\[([^\]]+)\]/g, seen = new Set(), out = [];
+  let m;
+  while ((m = re.exec(txt)) !== null) {
+    if (!seen.has(m[1])) { seen.add(m[1]); out.push(m[1]); }
+  }
+  return out;
+}
+function renderHtml(txt, vals) {
+  return txt.replace(/\[([^\]]+)\]/g, (match, k) => {
+    const v = vals[k] || '';
+    if (v) return `<span class="var-filled">${esc(v)}</span>`;
+    return `<span class="var-hl">${esc(match)}</span>`;
+  });
+}
+function filledText(txt, vals) {
+  return txt.replace(/\[([^\]]+)\]/g, (match, k) => vals[k] || match);
+}
+
+// ── RENDER ──
+function renderAll() {
+  const container = document.getElementById('promptList');
+  container.innerHTML = '';
+
+  ['A','B','C'].forEach(cat => {
+    const items = PROMPTS.filter(p => p.cat === cat);
+    const sec = document.createElement('div');
+    sec.className = 'cat-section';
+    sec.dataset.cat = cat;
+    const catNums = {A:'01',B:'02',C:'03'};
+    sec.innerHTML = `
+      <div class="cat-header" data-cat="${cat}">
+        <div class="cat-tag">${cat}</div>
+        <div>
+          <div class="cat-eyebrow">// SECTION ${catNums[cat]}</div>
+          <h2 class="cat-title">${CAT_LABELS[cat]}</h2>
+        </div>
+        <span class="cat-count">${items.length}개</span>
+      </div>`;
+
+    items.forEach(p => {
+      const vars = extractVars(p.prompt);
+      const varHtml = vars.length ? `
+        <div class="var-section">
+          <div class="var-section-label">▸ 변수 입력</div>
+          <div class="var-inputs">
+            ${vars.map(v => `
+              <div class="var-group">
+                <label class="var-label">[${esc(v)}]</label>
+                <input class="var-input" type="text" data-var="${esc(v)}"
+                  placeholder="${esc(VAR_HINTS[v] || v+' 입력')}" autocomplete="off">
+              </div>`).join('')}
+          </div>
+        </div>` : '';
+
+      const card = document.createElement('div');
+      card.className = 'prompt-card';
+      card.dataset.cat = p.cat;
+      card.dataset.id = p.id;
+      card.dataset.title = p.title;
+      card.dataset.prompt = p.prompt;
+      card.innerHTML = `
+        <button class="card-toggle" aria-expanded="false">
+          <span class="card-id">${p.id}</span>
+          <span class="card-title-text">${esc(p.title)}</span>
+          <span class="card-tool-badge">🔧 ${esc(p.tool)}</span>
+          <span class="card-arrow">▾</span>
+        </button>
+        <div class="card-body">
+          <div class="card-body-inner">
+            ${varHtml}
+            <div class="prompt-box" data-display>${renderHtml(p.prompt, {})}</div>
+            <div class="card-actions">
+              <button class="btn-copy" data-copy>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                복사
+              </button>
+              <a href="${esc(p.toolUrl)}" target="_blank" rel="noopener" class="btn-tool">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                ${esc(p.tool.split('/')[0].trim())} 열기
+              </a>
+            </div>
+            <div class="card-tip">💡 ${esc(p.tip)}</div>
+          </div>
+        </div>`;
+
+      sec.appendChild(card);
+    });
+    container.appendChild(sec);
+  });
+
+  bindEvents();
+}
+
+function bindEvents() {
+  // Accordion
+  document.querySelectorAll('.card-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.closest('.prompt-card');
+      const open = card.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  });
+
+  // Live variable replacement
+  document.querySelectorAll('.var-input').forEach(inp => {
+    inp.addEventListener('input', () => {
+      const card = inp.closest('.prompt-card');
+      const vals = {};
+      card.querySelectorAll('.var-input').forEach(i => { vals[i.dataset.var] = i.value; });
+      card.querySelector('[data-display]').innerHTML = renderHtml(card.dataset.prompt, vals);
+    });
+  });
+
+  // Copy
+  document.querySelectorAll('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.closest('.prompt-card');
+      const vals = {};
+      card.querySelectorAll('.var-input').forEach(i => { vals[i.dataset.var] = i.value; });
+      const text = filledText(card.dataset.prompt, vals);
+      navigator.clipboard.writeText(text).then(() => {
+        btn.classList.add('copied');
+        btn.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg> 복사됨!`;
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          btn.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> 복사`;
+        }, 2000);
+      });
+    });
+  });
+}
+
+// ── FILTER ──
+let activeCat = 'ALL';
+let query = '';
+
+function applyFilter() {
+  let visible = 0;
+  document.querySelectorAll('.prompt-card').forEach(card => {
+    const catOk = activeCat === 'ALL' || card.dataset.cat === activeCat;
+    const q = query.toLowerCase();
+    const txtOk = !q
+      || card.dataset.title.toLowerCase().includes(q)
+      || card.dataset.prompt.toLowerCase().includes(q);
+    if (catOk && txtOk) { card.classList.remove('hidden'); visible++; }
+    else card.classList.add('hidden');
+  });
+  document.querySelectorAll('.cat-section').forEach(sec => {
+    const any = sec.querySelectorAll('.prompt-card:not(.hidden)').length > 0;
+    sec.style.display = any ? '' : 'none';
+  });
+  document.getElementById('resultCount').textContent = visible;
+  document.getElementById('noResults').style.display = visible === 0 ? 'flex' : 'none';
+}
+
+document.getElementById('searchInput').addEventListener('input', e => {
+  query = e.target.value;
+  applyFilter();
+});
+
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeCat = btn.dataset.cat;
+    applyFilter();
+  });
+});
+
+document.getElementById('expandAll').addEventListener('click', () => {
+  document.querySelectorAll('.prompt-card:not(.hidden)').forEach(c => {
+    c.classList.add('open');
+    c.querySelector('.card-toggle').setAttribute('aria-expanded','true');
+  });
+});
+document.getElementById('collapseAll').addEventListener('click', () => {
+  document.querySelectorAll('.prompt-card').forEach(c => {
+    c.classList.remove('open');
+    c.querySelector('.card-toggle').setAttribute('aria-expanded','false');
+  });
+});
+
+// ── INIT ──
+renderAll();
+applyFilter();
+
+// Logo → scroll to top
+document.querySelector('.logo-wrap').addEventListener('click', function(e) {
+  e.preventDefault();
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+
+// Theme toggle
+const themeBtn = document.getElementById('themeToggle');
+if (localStorage.getItem('theme') === 'light') {
+  document.body.classList.add('light');
+  themeBtn.textContent = '🌙 어둡게';
+}
+themeBtn.addEventListener('click', function() {
+  const isLight = document.body.classList.toggle('light');
+  themeBtn.textContent = isLight ? '🌙 어둡게' : '☀️ 밝게';
+  localStorage.setItem('theme', isLight ? 'light' : 'dark');
+});
+</script>
+</body>
+</html>
